@@ -18,22 +18,9 @@ This patch brings the character art, the repainted backgrounds and the evidence 
 
 ## What has been tested
 
-Finished:
+I installed v1.0.3 on an original 3DS and played the first game for a few minutes, and ran the opening of all 14 episodes in the Azahar emulator. Later parts of the episodes haven't been played on this version, and the LayeredFS zip hasn't been started on a real 3DS yet. [TESTING.md](TESTING.md) has the details.
 
-- v1.0.3 on an original 3DS: I installed the `.cia`, the title screen shows v1.0.3, I played the first game for a few minutes, and my save was still there after a restart.
-- v1.0.3 on the Azahar emulator: I ran the opening of all 14 episodes without a crash or a picture fault from the patch.
-- The face close-ups and the lunch boxes in v1.0.3 were checked by swapping them into an early scene. The rest of the new and repaired pictures were compared with the originals outside the game.
-- Earlier builds, on the same 3DS: I played the start of each game's first trial on v0.13, and started v1.0.
-- Existing saves load. In the earlier builds where I compared the save files, a run on the emulator didn't change them.
-- The LayeredFS zip: the original game starts on Azahar with only its two files loaded, and the title screen shows v1.0.3.
-
-Not finished:
-
-- The LayeredFS zip hasn't been started on a real 3DS yet.
-- Later parts of the episodes haven't been played on v1.0.3 at all, and late-game scenes haven't been played on a real 3DS with any version.
-- Some of the character files are larger than the ones they replace. Every character I brought on screen in the emulator or on the console loaded without a crash. Characters I didn't bring on screen haven't been checked that way.
-
-If something looks wrong, please [open an issue](https://github.com/Akoi89/aat-3ds-steam-enhanced/issues) on this repository. Tell me which game and case you were in, and roughly where. A photo of the screen helps more than a description does.
+If something looks wrong, please [open an issue](https://github.com/Akoi89/aat-3ds-steam-enhanced/issues) and tell me which game and case you were in, and roughly where. A photo of the screen helps more than a description does.
 
 ## Known problems
 
