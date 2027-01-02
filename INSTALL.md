@@ -25,7 +25,7 @@ Then decrypt it on the PC:
 3. Put the `.cia` in that folder and run `Batch CIA 3DS Decryptor.bat`.
 4. It writes `<your file name>-decrypted.cci` next to it, **385,191,936 bytes**. Don't rebuild, trim or re-pack it. Keep it, because you need the same file for updates.
 
-Your `.cci` won't have the same hash as mine, and that's fine. The decryptor writes random bytes into a small area of the file header (44 bytes), and the patch ignores that area. Everything else has to match. The real proof is the hash of the patched `.cia` at the end.
+Your `.cci` won't have the same hash as mine, and that's fine. The decryptor writes random bytes into a small area of the file header (44 bytes), and the patch ignores that area. Everything else has to match. Check the hash of the patched `.cia` at the end instead.
 
 ## Getting the original back
 
@@ -76,7 +76,7 @@ This way skips dumping, decrypting and patching. Luma3DS loads two replacement f
 4. Copy its `luma` folder to the root of your SD card, merging it with the `luma` folder that's already there. **Don't replace that folder.** It holds your other Luma files. You should end up with `luma/titles/0004000000138F00/romfs/pack.dat` and `pack.inc`.
 5. Start the game. The title screen should say **Steam Enhanced v1.0.3**.
 
-To update, copy the new `pack.dat` and `pack.inc` over the old ones. To go back to the original game, delete the `romfs` folder inside `luma/titles/0004000000138F00`. Your saves aren't touched either way. The hashes of both files are in the zip's `README.txt`.
+To update, copy the new `pack.dat` and `pack.inc` over the old ones. To go back to the original game, delete `pack.dat` and `pack.inc` from `luma/titles/0004000000138F00/romfs` and leave anything else there. Your saves aren't touched either way. The hashes of both files are in the zip's `README.txt`.
 
 ## More fixes
 

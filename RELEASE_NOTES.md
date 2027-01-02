@@ -54,8 +54,8 @@ To report a problem, [open an issue](https://github.com/Akoi89/aat-3ds-steam-enh
 ## <a name="known-problems"></a>Known issues
 
 - A few animations keep some of the original 3DS art. In those spots the Steam image has a gap, or no part that lines up with the 3DS sprite, so I used the original pixels.
-- The ID card and newspaper icons are as hard to read as the 3DS ones. None of my attempts made them clearer, so they stay as they were.
-- One character's cup has a faint gap in its outline. Filling it would erase the outline itself, so I left it.
+- The ID card and newspaper icons are as hard to read as the 3DS ones.
+- One character's cup has a faint gap in its outline.
 
 ## Files
 

@@ -18,7 +18,7 @@ The Steam release of *Phoenix Wright: Ace Attorney Trilogy* has redrawn characte
 | <img src="images/judge-before.png" width="400" alt="The judge in the original 3DS version, with washed-out columns and window frames behind him"> | <img src="images/judge-after.png" width="400" alt="The same moment in v1.0.3, with a redrawn beard and clearly drawn columns"> |
 | <img src="images/payne-before.png" width="400" alt="Payne at the prosecution bench in the original 3DS version"> | <img src="images/payne-after.png" width="400" alt="The same moment in v1.0.3, with the redrawn Payne and repainted bench"> |
 
-The original 3DS art is on the left, with thicker outlines and stronger contrast. The Steam art is on the right, with thinner lines, softer shading and more detail in the background.
+The original 3DS art is on the left and the Steam art is on the right. Look at the shading on Phoenix's jacket, the judge's beard and the columns behind him.
 
 Nearly every character in *Ace Attorney*, *Justice for All* and *Trials and Tribulations* uses the redrawn Steam sprites, with cleaner outlines and new shading and colors.
 
@@ -112,7 +112,7 @@ With the Luma folder, copy `pack.dat` and `pack.inc` from the new LayeredFS zip 
 
 - A few animations keep some of the original 3DS art, where the Steam image has a gap or no part that lines up with the 3DS sprite.
 - The ID card and newspaper icons are as hard to read as in the original.
-- One character's cup has a faint gap in its outline. Filling it would erase the outline.
+- One character's cup has a faint gap in its outline.
 
 ## <a name="what-has-been-tested"></a><a name="testing-and-reports"></a>Testing
 
