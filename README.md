@@ -1,118 +1,145 @@
 # Ace Attorney Trilogy 3DS: Steam Enhanced
 
-Capcom's redrawn character art, repainted courtrooms and cleaner evidence icons from the Steam release, carried onto the US 3DS version of *Phoenix Wright: Ace Attorney Trilogy*. Most of the animation frames the 3DS version cut are back too. You need your own copy of the game.
+The Steam release of *Phoenix Wright: Ace Attorney Trilogy* has redrawn characters and repainted courtrooms that the 3DS version never received. This patch ports that artwork to the US 3DS version and restores most of the animation frames the 3DS release cut. It covers all three games and keeps the original dialogue, music and saves.
 
-### [⬇ Download v1.0.3](https://github.com/Akoi89/aat-3ds-steam-enhanced/releases/latest)
+> [!IMPORTANT]
+> **US eShop version only**, title ID `0004000000138F00`. There is no European build. You need your own copy of the game.
 
-<p>
-  <img src="images/title.png" width="400" alt="The Ace Attorney Trilogy title screen with Steam Enhanced v1.0.3 in the corner">
-  <img src="images/courtroom.png" width="400" alt="The wide courtroom view with the judge, both lawyers and the gallery">
-</p>
+<a name="-download-v103"></a>**[Download v1.0.3](https://github.com/Akoi89/aat-3ds-steam-enhanced/releases/latest)** | [Installation](#installation) | [Changelog](RELEASE_NOTES.md#version-history) | [Report a bug](https://github.com/Akoi89/aat-3ds-steam-enhanced/issues)
+
+## <a name="what-you-get"></a>Graphical improvements
+
+### Characters
 
 | Original 3DS | Steam Enhanced |
 |---|---|
-| <img src="images/lobby-before.png" width="400" alt="Mia in the court lobby in the original 3DS version"> | <img src="images/lobby-after.png" width="400" alt="The same moment with the Steam art"> |
+| <img src="images/lobby-before.png" width="400" alt="Mia in the court lobby in the original 3DS version, with heavy outlines and a high-contrast background"> | <img src="images/lobby-after.png" width="400" alt="The same moment in v1.0.3, with the redrawn Mia and the repainted lobby"> |
 
-## What you get
+Nearly every character in *Ace Attorney*, *Justice for All* and *Trials and Tribulations* uses the redrawn Steam sprites, with cleaner outlines and new shading and colors.
 
-- **Redrawn characters.** Nearly every character in all three games (*Ace Attorney*, *Justice for All* and *Trials and Tribulations*) uses Capcom's newer art, with cleaner outlines and the redraw's shading and colours.
-- **Smoother animation.** Most of the in-between frames the 3DS version dropped are back, like the half-closed eye in the middle of a blink.
-- **Repainted backgrounds.** The courtroom views, the court lobby, the judge's bench and a few others. The ones Steam didn't repaint stay as they were.
-- **Cleaner evidence pictures** in the Court Record, plus a handful of misspelled captions fixed.
+In the Steam version, a character's eyes are briefly half closed during a blink. The 3DS release skipped that frame and went straight from open to closed. Most blinks and gestures now have those steps again, and sounds tied to an animation still play at the same moments as before.
 
-It isn't an HD patch: the 3DS still draws at its own resolution, so the Steam art is scaled down to fit. The dialogue, the music and your saves are left alone.
+### Backgrounds
 
-New in 1.0.3: Steam art for the bodies in the face close-ups, the small courtroom figures and most of the first game's lunch boxes, plus repairs to pictures that were cut off or drawn in pieces. The [release notes](RELEASE_NOTES.md) have the full list.
+<img src="images/courtroom.png" width="600" alt="The wide courtroom view in v1.0.3, with the judge, both benches and the gallery">
 
-## What you need
+The courtroom views, the judge's bench, the court lobby shown above and a few other locations use the repainted Steam versions. Capcom repainted only some backgrounds for Steam, and the rest keep their 3DS art.
 
-- A modded 3DS with GodMode9 and FBI. You have both if you followed the usual modding guide.
-- The **US eShop** version of the game, title ID `0004000000138F00`. There's no European build.
-- About 800 MB free on your SD card, for the `.cia` you copy over and the installed game. You can delete the `.cia` afterwards.
-- A Windows PC for the main install. The [Luma folder](#layeredfs-option-luma3ds) doesn't need any patching on a PC.
-- [Batch CIA 3DS Decryptor](https://gbatemp.net/download/batch-cia-3ds-decryptor.35098/download?version=35152).
+### Evidence
+
+Court Record icons use the Steam art wherever it differs clearly from the original. In the first game, for example, the attorney's badge is gold instead of bronze. I also corrected a handful of misspelled captions that the game stores as images.
+
+### Resolution
+
+The artwork is scaled down to the 3DS's native resolution, so this is not an HD patch.
+
+## New in v1.0.3
+
+- Uses Steam art for the characters' bodies in the face close-ups, the small courtroom figures and nearly all of the first game's lunch boxes.
+- Repairs sprites that were cut off or had missing or misplaced parts.
+
+The [release notes](RELEASE_NOTES.md#version-history) have the full list.
+
+## <a name="what-you-need"></a>Requirements
+
+You need the US eShop version of the game on a modded 3DS, and one of these two methods. Don't use both at the same time.
+
+| | Patched `.cia` | <a name="layeredfs-option-luma3ds"></a>Luma folder (the LayeredFS zip) |
+|---|---|---|
+| How it works | You patch a dump of your game on a PC and install the result over the original | Luma3DS loads two files from the SD card over the installed game |
+| Download | about 18 MB | about 115 MB |
+| Needs | GodMode9, FBI, a Windows PC, [Batch CIA 3DS Decryptor](https://gbatemp.net/download/batch-cia-3ds-decryptor.35098/download?version=35152) and about 800 MB free on the SD card | Luma3DS with Enable game patching on |
+| Run on | an original 3DS and Azahar | Azahar only, not yet a real 3DS |
+| Steps | [Installation](#installation) | [Luma folder](INSTALL.md#luma-folder) |
+
+The 800 MB covers the `.cia` you copy over and the installed game. You can delete the `.cia` afterwards. Checkpoint or JKSM is needed to back up your save.
 
 > [!IMPORTANT]
-> **Dump the game as an encrypted CIA and decrypt it on the PC, not in GodMode9.** GodMode9's own decrypt gives you a file of the right size with different bytes in it, and the patch will refuse it.
+> **Dump the game as an encrypted CIA and decrypt it on the PC, not in GodMode9.** A file that GodMode9 decrypted or trimmed has the right size but different bytes, and the patch will refuse it.
 
-## <a name="apply-the-patch-windows"></a>Install
+## <a name="apply-the-patch-windows"></a><a name="install"></a>Installation
 
-Already playing an older version? Read [Updating](#updating-from-an-older-version) first.
+These steps make and install the patched `.cia`. Already playing an older version? Read [Updating](#updating) first.
 
-1. In GodMode9, press HOME, choose Title manager, then the SD card, press A on the game, then Manage Title, then **Build CIA (legit)**. Don't pick Build CIA (standard), because that one decrypts. The file ends up in `gm9/out` on the SD card.
-2. Copy it to your PC and check its size. It must be 385,205,248 bytes (right click, Properties, the Size line). If it isn't, stop and see [Getting the right dump](INSTALL.md#getting-the-right-dump). Once it's on your PC you can delete the copy in `gm9/out`.
-3. Extract Batch CIA 3DS Decryptor to a new folder, put the `.cia` in it and run `Batch CIA 3DS Decryptor.bat`. You should end up with a file ending in `-decrypted.cci`, 385,191,936 bytes.
-4. Download `AAT-steam-enhanced-v1.0.3-RHDN.zip`, listed under Assets on the [latest release](https://github.com/Akoi89/aat-3ds-steam-enhanced/releases/latest), and extract it to another new folder. You only need this one file.
-5. Drag the `-decrypted.cci` onto `apply_patch.bat` in that folder. It makes `AAT-steam-enhanced-v1.0.3.cia` and says whether the hash matches. If it doesn't, don't install the file, and see [More fixes](INSTALL.md#more-fixes).
-6. Copy the new `.cia` anywhere on your SD card. If you have a folder called `luma/titles/0004000000138F00` there, delete or rename it, because its files would hide the patch.
-7. Back up your save with Checkpoint or JKSM. The patch doesn't touch it, but it's a good habit. Then open FBI, find the `.cia` and install it. Don't delete the game first. This goes on top of it.
-8. Start the game. The bottom right of the title screen should say **Steam Enhanced v1.0.3**.
+1. In GodMode9, press HOME, choose Title manager, then the SD card, press A on the game, then Manage Title, then **Build CIA (legit)**. Don't pick Build CIA (standard), which decrypts the game. The file ends up in `gm9/out` on the SD card.
+2. Copy it to your PC and check its size. It must be 385,205,248 bytes (right click, Properties, the byte count on the Size line, not Size on disk). If it isn't, stop and see [Getting the right dump](INSTALL.md#getting-the-right-dump). Once it's on your PC you can delete the copy in `gm9/out`.
+3. Extract Batch CIA 3DS Decryptor to a new folder, put the `.cia` in it and run `Batch CIA 3DS Decryptor.bat`. It creates a file ending in `-decrypted.cci`, which must be 385,191,936 bytes. If it isn't, see [Getting the right dump](INSTALL.md#getting-the-right-dump). Keep this file, because you need it again for updates.
+4. Download `AAT-steam-enhanced-v1.0.3-RHDN.zip`, listed under Assets on the [latest release](https://github.com/Akoi89/aat-3ds-steam-enhanced/releases/latest), and extract all of it to another new folder. You don't need the other downloads for this method.
+5. Drag the `-decrypted.cci` onto `apply_patch.bat` in that folder. It creates `AAT-steam-enhanced-v1.0.3.cia` in the same folder and checks its hash. Only continue if it says the hash matches. If it doesn't, see [More fixes](INSTALL.md#more-fixes).
+6. Copy `AAT-steam-enhanced-v1.0.3.cia` anywhere on your SD card. If the card has a folder called `luma/titles/0004000000138F00`, rename it, because its files would load over the patch.
+7. Back up your save with Checkpoint or JKSM. Then open FBI, find `AAT-steam-enhanced-v1.0.3.cia` and install it over the game. Don't delete the game first.
+8. Start the game. The bottom right of the title screen should say **Steam Enhanced v1.0.3**:
 
-## <a name="troubleshooting"></a>If something goes wrong
+   <img src="images/title.png" width="400" alt="The title screen with Steam Enhanced v1.0.3 in the bottom right corner">
 
-- **"Target window checksum mismatch", or the patch is refused:** it's nearly always the dump, not the patch. See [Getting the right dump](INSTALL.md#getting-the-right-dump).
-- **The title screen doesn't say v1.0.3:** check that the install finished, that you started the US trilogy, and that there's no leftover Luma folder for this game.
-- **The Luma folder does nothing:** check that Enable game patching is on, and that both files are in `luma/titles/0004000000138F00/romfs`.
+## <a name="updating-from-an-older-version"></a>Updating
 
-[More fixes are here](INSTALL.md#more-fixes).
+Back up your save first, and don't delete the game. Then repeat steps 4 to 8 of the [installation](#installation) with the original `-decrypted.cci` you used last time.
 
-## Updating from an older version
+An already patched `.cia` won't work as the source, and neither will a dump taken while a patched version is installed. If you no longer have the original, see [Getting the original back](INSTALL.md#getting-the-original-back).
 
-Patch the same original `.cci` you used last time and install the new `.cia` over the old one. Back up your save first, and don't delete the game. An already patched `.cia` won't work as the source, and neither will a dump taken while a patched version is installed. If you no longer have the original, see [Getting the original back](INSTALL.md#getting-the-original-back).
-
-With the Luma folder, copy the new `pack.dat` and `pack.inc` over the old ones. Your saves carry over either way.
+With the Luma folder, copy `pack.dat` and `pack.inc` from the new LayeredFS zip over the old ones in `luma/titles/0004000000138F00/romfs`. Your saves carry over either way.
 
 ## Other ways to install and play
 
-- <a name="layeredfs-option-luma3ds"></a>**A Luma folder:** Luma3DS loads two files from your SD card over the game you already have. There's no dumping or patching, and deleting the folder undoes it, but the download is bigger. I've only run this one in an emulator so far. [Steps are here](INSTALL.md#luma-folder).
-- **Running xdelta yourself:** the plain `.xdelta` is on the release page too, and the commands are in [Patching by hand](INSTALL.md#patching-by-hand).
-- **Azahar:** the patched `.cia` runs there as well.
+- Run xdelta yourself: the plain `.xdelta` is on the release page, and the commands are in [Patching by hand](INSTALL.md#patching-by-hand).
+- Play in Azahar: the patched `.cia` runs there as well.
 
-Don't use the Luma folder and the patched `.cia` at the same time.
+## <a name="if-something-goes-wrong"></a>Troubleshooting
 
-## Known problems
+- "Target window checksum mismatch", or the patch is refused: the dump is almost always the cause. See [Getting the right dump](INSTALL.md#getting-the-right-dump).
+- The title screen doesn't say v1.0.3: check that the install finished, and that you started the US trilogy. With the patched `.cia`, also check that there's no leftover Luma folder for this game.
+- The Luma folder does nothing: check that Enable game patching is on in the Luma3DS settings (hold Select while the console boots), and that `pack.dat` and `pack.inc` are in `luma/titles/0004000000138F00/romfs`.
 
-- **A few animations keep some of the original 3DS art,** where Steam's picture has a gap or nothing that lines up.
-- **The ID card and newspaper icons are as hard to read as before.** Nothing I tried made them any clearer, so I left them.
-- **One character's cup has a faint thin line in its outline.** Filling it would erase the outline.
+[More fixes](INSTALL.md#more-fixes) covers the remaining cases.
 
-## <a name="what-has-been-tested"></a>Testing and reports
+## <a name="known-problems"></a>Known issues
 
-I installed v1.0.3 on an original 3DS and played the first game for a few minutes, and my save was still there after a restart. In the Azahar emulator I ran the opening of all 14 episodes. Later parts of the episodes haven't been played on this version, and the Luma folder hasn't been on a real 3DS yet. [TESTING.md](TESTING.md) has the details.
+- A few animations keep some of the original 3DS art, where the Steam image has a gap or no part that lines up with the 3DS sprite.
+- The ID card and newspaper icons are as hard to read as in the original.
+- One character's cup has a faint gap in its outline. Filling it would erase the outline.
 
-If something looks wrong, open an [issue](https://github.com/Akoi89/aat-3ds-steam-enhanced/issues) and tell me the game, the case and roughly where you were. A photo of the screen helps most.
+## <a name="what-has-been-tested"></a><a name="testing-and-reports"></a>Testing
 
-## <a name="files"></a>File sizes and hashes
+I installed v1.0.3 on an original 3DS and played the first game for a few minutes. My save was still there after a restart. In the Azahar emulator I ran the opening of all 14 episodes, and started the game with the Luma folder.
 
-Your own files. The hash of the `.cci` differs from one dump to the next, so only the size is listed, and a matching size alone doesn't prove the file is right.
+Later parts of the episodes haven't been played on this version, or on a real 3DS in any version. The Luma folder hasn't been run on a real 3DS. [TESTING.md](TESTING.md) has the details.
 
-| Source | Size |
+To report a problem, open an [issue](https://github.com/Akoi89/aat-3ds-steam-enhanced/issues) with the game, the case and roughly where you were. A photo of the screen helps most.
+
+## <a name="files"></a><a name="file-sizes-and-hashes"></a>Files and hashes
+
+Your dump and the decrypted file should have these sizes. The hash of the `.cci` differs from one dump to the next, so only the size is listed, and a matching size alone doesn't prove the file is right.
+
+| Source | Size (bytes) |
 |---|---:|
 | Your encrypted dump (`.cia`) | 385,205,248 |
 | Once decrypted (`.cci`) | 385,191,936 |
 
-The downloads, and the `.cia` the patch should produce. The `.cia` isn't posted anywhere; the hash lets you check yours.
+The first three files are the downloads. The last is the `.cia` that the patch creates on your PC, which isn't part of the release; the hash lets you check yours.
 
-| File | Size | SHA-256 |
+| File | Size (bytes) | SHA-256 |
 |---|---:|---|
 | `AAT-steam-enhanced-v1.0.3-RHDN.zip` | 18,500,494 | c77b1c34100aa3fd8b50bd4534c2dc65feed38ba394b33cb7dca8a6e31d54a32 |
 | `AAT-steam-enhanced-v1.0.3.xdelta` | 18,360,917 | cb728e9f82ee5ed8a9c533cf43ddc1cd9f161983021dbeefc136191fcb38a26d |
 | `AAT-steam-enhanced-v1.0.3-LayeredFS.zip` | 115,419,832 | 12aea7cf37b6900c73002e6e0c1a4d4883176b69127c2381e0a9599efe9ddb24 |
 | `AAT-steam-enhanced-v1.0.3.cia` | 386,208,768 | 47279297b1bcbfd53beb38616c3fade74ff942078f5b431c1ea8232233a44252 |
 
-## All the documents
+## <a name="all-the-documents"></a>Documentation
 
 - [INSTALL.md](INSTALL.md): the longer install guide, with the Luma folder, patching by hand and more fixes
 - [RELEASE_NOTES.md](RELEASE_NOTES.md): what the patch does and what each version changed
-- [TESTING.md](TESTING.md): what's been tested and what hasn't
+- [TESTING.md](TESTING.md): test coverage for v1.0.3 and earlier builds
 
 ## Credits
 
-- **Capcom:** the game, and the Steam trilogy art this patch is built from.
-- **GrouchoGlasses42,** for the earlier Ace Attorney Trilogy 3DS Missing Frame Restoration Mod. Comparing my results with it helped me work out how to line Steam's art up on the 3DS. This patch was built separately and uses no files or code from it.
+- Capcom, for the game and the Steam trilogy art this patch is built from.
+- GrouchoGlasses42, for the earlier Ace Attorney Trilogy 3DS Missing Frame Restoration Mod. Comparing my results with it helped me work out how to line up the Steam art on the 3DS. This patch was built separately and uses no files or code from it.
 - xdelta3 (Joshua MacDonald), makerom, 3dstool, etcpak, Luma3DS and Azahar.
-- LaMa, an image inpainting model, extends a few backgrounds where Steam's picture doesn't cover the whole 3DS screen.
+- LaMa, an image inpainting model used to extend a few backgrounds where the Steam image doesn't cover the whole 3DS screen.
 
-The tooling was written with LLM assistance (Claude, through Claude Code). Every change was checked against the shipped files, and many of them on screen too.
+## AI assistance
+
+The tooling was written with LLM assistance (Claude, through Claude Code). I directed the work and decided which changes to include.
 
 *Phoenix Wright: Ace Attorney Trilogy* is © Capcom. This is an unofficial fan patch and isn't affiliated with or endorsed by Capcom.

@@ -1,6 +1,6 @@
 # Install guide
 
-The short version is in the [README](README.md#apply-the-patch-windows). This page has the details, the other ways to install, and more fixes.
+The short version is in the [README](README.md#installation). This page covers dumping in detail, the other installation methods and more fixes.
 
 - [Getting the right dump](#getting-the-right-dump)
 - [Getting the original back](#getting-the-original-back)
@@ -20,10 +20,10 @@ The patch turns a **decrypted `.cci`** of the US game into the patched `.cia`. I
 
 Then decrypt it on the PC:
 
-1. Check that the dumped `.cia` is **385,205,248 bytes** (right click, Properties, the Size line). If it isn't, dump it again before you spend time decrypting.
+1. Check that the dumped `.cia` is **385,205,248 bytes** (right click, Properties, the byte count on the Size line, not Size on disk). If it isn't, dump it again before you spend time decrypting.
 2. Get [Batch CIA 3DS Decryptor](https://gbatemp.net/download/batch-cia-3ds-decryptor.35098/download?version=35152) and extract it to a new folder.
 3. Put the `.cia` in that folder and run `Batch CIA 3DS Decryptor.bat`.
-4. It writes `<your file name>-decrypted.cci` next to it, **385,191,936 bytes**. Don't rebuild, trim or re-pack it.
+4. It writes `<your file name>-decrypted.cci` next to it, **385,191,936 bytes**. Don't rebuild, trim or re-pack it. Keep it, because you need the same file for updates.
 
 Your `.cci` won't have the same hash as mine, and that's fine. The decryptor writes random bytes into a small area of the file header (44 bytes), and the patch ignores that area. Everything else has to match. The real proof is the hash of the patched `.cia` at the end.
 
@@ -68,7 +68,7 @@ If it isn't, don't install the file. See [More fixes](#more-fixes).
 
 ## Luma folder
 
-This way skips dumping, decrypting and patching. Luma3DS loads two replacement files from your SD card when the game starts. The zip is about 115 MB, against 18 MB for the patch, because it holds a whole modified copy of the game's graphics archive and not just the differences. It only works on top of the installed US game. I've only run it in an emulator so far.
+This way skips dumping, decrypting and patching. Luma3DS loads two replacement files from your SD card when the game starts. The zip is about 115 MB, against 18 MB for the patch, because it holds a whole modified copy of the game's graphics archive and not just the differences. It only works on top of the installed US game. I have run it in an emulator, not on a real 3DS.
 
 1. Have the original US game installed. If you already installed the patched `.cia`, you don't need this.
 2. In Luma3DS, turn on **Enable game patching**: hold Select while the console boots, tick it, and press Start to save.
@@ -80,11 +80,11 @@ To update, copy the new `pack.dat` and `pack.inc` over the old ones. To go back 
 
 ## More fixes
 
-- **"Target window checksum mismatch":** the source isn't the file the patch was made from. Usually GodMode9 decrypted or trimmed the dump, or it was built with Build CIA (standard), or a patched version was installed when you dumped. [Dump it again](#getting-the-right-dump).
-- **The output has the right size but the wrong hash:** don't install it. Check that you hashed the new file, and that the patch matches the [hash in the README](README.md#files). If both are right, the source is the problem.
-- **xdelta UI reports an error:** check that the source and patch are the right files and that you can write to the output folder.
-- **The decryptor gave me a different file name, or no `.cci`:** the name doesn't matter. If there's no `.cci` at all, check that you dumped the US eShop game, title ID `0004000000138F00`, as a CIA.
-- **The title screen doesn't say v1.0.3:** check that the install finished and that you started the US trilogy, and remove any `luma/titles/0004000000138F00` folder, since its files load over the patched ones.
-- **The Luma folder does nothing:** check that Enable game patching is on, that the folder is spelled exactly `luma/titles/0004000000138F00/romfs`, and that both `pack.dat` and `pack.inc` are in it.
+- "Target window checksum mismatch": the source isn't the file the patch was made from. Usually GodMode9 decrypted or trimmed the dump, or it was built with Build CIA (standard), or a patched version was installed when you dumped. [Dump it again](#getting-the-right-dump).
+- The output has the right size but the wrong hash: don't install it. Check that you hashed the new file, and that the patch matches the [hash in the README](README.md#files). If both are right, the source is the problem.
+- xdelta UI reports an error: check that the source and patch are the right files and that you can write to the output folder.
+- The decryptor gave me a different file name, or no `.cci`: the name doesn't matter. If there's no `.cci` at all, check that you dumped the US eShop game, title ID `0004000000138F00`, as a CIA.
+- The title screen doesn't say v1.0.3: check that the install finished and that you started the US trilogy, and, if you installed the patched `.cia`, rename any `luma/titles/0004000000138F00` folder, since its files load over the patched ones.
+- The Luma folder does nothing: check that Enable game patching is on, that the folder is spelled exactly `luma/titles/0004000000138F00/romfs`, and that both `pack.dat` and `pack.inc` are in it.
 
 Still stuck? Open an [issue](https://github.com/Akoi89/aat-3ds-steam-enhanced/issues) and tell me how you dumped the game and what the error said.
