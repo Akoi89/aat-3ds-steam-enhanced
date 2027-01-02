@@ -14,18 +14,33 @@ The Steam release of *Phoenix Wright: Ace Attorney Trilogy* has redrawn characte
 | Original 3DS | Steam Enhanced |
 |---|---|
 | <img src="images/lobby-before.png" width="400" alt="Mia in the court lobby in the original 3DS version, with heavy outlines and a high-contrast background"> | <img src="images/lobby-after.png" width="400" alt="The same moment in v1.0.3, with the redrawn Mia and the repainted lobby"> |
+| <img src="images/phoenix-before.png" width="400" alt="Phoenix at the defense bench in the original 3DS version, with black outlines on the wood behind him"> | <img src="images/phoenix-after.png" width="400" alt="The same moment in v1.0.3, with redrawn shading on Phoenix and softer wood behind him"> |
+| <img src="images/judge-before.png" width="400" alt="The judge in the original 3DS version, with washed-out columns and window frames behind him"> | <img src="images/judge-after.png" width="400" alt="The same moment in v1.0.3, with a redrawn beard and clearly drawn columns"> |
+| <img src="images/payne-before.png" width="400" alt="Payne at the prosecution bench in the original 3DS version"> | <img src="images/payne-after.png" width="400" alt="The same moment in v1.0.3, with the redrawn Payne and repainted bench"> |
+
+The original 3DS art is on the left, with thicker outlines and stronger contrast. The Steam art is on the right, with thinner lines, softer shading and more detail in the background.
 
 Nearly every character in *Ace Attorney*, *Justice for All* and *Trials and Tribulations* uses the redrawn Steam sprites, with cleaner outlines and new shading and colors.
 
 In the Steam version, a character's eyes are briefly half closed during a blink. The 3DS release skipped that frame and went straight from open to closed. Most blinks and gestures now have those steps again, and sounds tied to an animation still play at the same moments as before.
 
+<img src="images/blink-steps.png" width="600" alt="Three close-ups of Phoenix blinking in v1.0.3: eyes open, half closed and closed">
+
+Phoenix blinking in v1.0.3, with the half-closed step in the middle.
+
 ### Backgrounds
 
-<img src="images/courtroom.png" width="600" alt="The wide courtroom view in v1.0.3, with the judge, both benches and the gallery">
+| Original 3DS | Steam Enhanced |
+|---|---|
+| <img src="images/courtroom-before.png" width="400" alt="The wide courtroom view in the original 3DS version, with bright, blurry woodwork and windows"> | <img src="images/courtroom-after.png" width="400" alt="The same view in v1.0.3, with the repainted woodwork, floor tiles and gallery"> |
 
 The courtroom views, the judge's bench, the court lobby shown above and a few other locations use the repainted Steam versions. Capcom repainted only some backgrounds for Steam, and the rest keep their 3DS art.
 
 ### Evidence
+
+| Original 3DS | Steam Enhanced |
+|---|---|
+| <img src="images/badge-before.png" width="400" alt="The attorney's badge in the Court Record in the original 3DS version, in bronze"> | <img src="images/badge-after.png" width="400" alt="The same icon in v1.0.3, in gold"> |
 
 Court Record icons use the Steam art wherever it differs clearly from the original. In the first game, for example, the attorney's badge is gold instead of bronze. I also corrected a handful of misspelled captions that the game stores as images.
 
