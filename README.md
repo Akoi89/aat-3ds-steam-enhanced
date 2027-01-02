@@ -15,18 +15,20 @@ The Steam release of *Phoenix Wright: Ace Attorney Trilogy* has redrawn characte
 |---|---|
 | <img src="images/lobby-before.png" width="400" alt="Mia in the court lobby in the original 3DS version, with heavy outlines and a high-contrast background"> | <img src="images/lobby-after.png" width="400" alt="The same moment in v1.0.3, with the redrawn Mia and the repainted lobby"> |
 | <img src="images/phoenix-before.png" width="400" alt="Phoenix at the defense bench in the original 3DS version, with black outlines on the wood behind him"> | <img src="images/phoenix-after.png" width="400" alt="The same moment in v1.0.3, with redrawn shading on Phoenix and softer wood behind him"> |
-| <img src="images/judge-before.png" width="400" alt="The judge in the original 3DS version, with washed-out columns and window frames behind him"> | <img src="images/judge-after.png" width="400" alt="The same moment in v1.0.3, with a redrawn beard and clearly drawn columns"> |
-| <img src="images/payne-before.png" width="400" alt="Payne at the prosecution bench in the original 3DS version"> | <img src="images/payne-after.png" width="400" alt="The same moment in v1.0.3, with the redrawn Payne and repainted bench"> |
+| <img src="images/judge-before.png" width="400" alt="The judge in the third game, in the original 3DS version, with washed-out columns and window frames behind him"> | <img src="images/judge-after.png" width="400" alt="The same moment in v1.0.3, with a redrawn beard and clearly drawn columns"> |
+| <img src="images/payne-before.png" width="400" alt="Payne at the prosecution bench in the second game, in the original 3DS version"> | <img src="images/payne-after.png" width="400" alt="The same moment in v1.0.3, with the redrawn Payne and repainted bench"> |
 
-The original 3DS art is on the left and the Steam art is on the right. Look at the shading on Phoenix's jacket, the judge's beard and the columns behind him.
+Mia and Phoenix are from the first game, the judge is from the third and Payne is from the second. Look at the shading on Phoenix's jacket, the judge's beard and the columns behind him.
 
 Nearly every character in *Ace Attorney*, *Justice for All* and *Trials and Tribulations* uses the redrawn Steam sprites, with cleaner outlines and new shading and colors.
 
-In the Steam version, a character's eyes are briefly half closed during a blink. The 3DS release skipped that frame and went straight from open to closed. Most blinks and gestures now have those steps again, and sounds tied to an animation still play at the same moments as before.
+The 3DS release left steps out of many animations. In Edgeworth's blink, for example, his eyes go straight from open to closed, while the Steam version has a half-closed step in between. Most of the missing steps are back, and sounds tied to an animation still play at the same moments as before.
 
-<img src="images/blink-steps.png" width="600" alt="Three close-ups of Phoenix blinking in v1.0.3: eyes open, half closed and closed">
+| Original 3DS | Steam Enhanced |
+|---|---|
+| <img src="images/blink-before.png" width="400" alt="The two pictures in Edgeworth's blink in the original 3DS version: eyes open and closed"> | <img src="images/blink-after.png" width="400" alt="The three pictures in v1.0.3: eyes open, half closed and closed"> |
 
-Phoenix blinking in v1.0.3, with the half-closed step in the middle.
+These close-ups are taken from the game files and enlarged.
 
 ### Backgrounds
 
